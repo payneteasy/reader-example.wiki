@@ -1,6 +1,14 @@
 Changes
 =======
 
+1.4-22
+------
+* Fixed a rare problem with MSR
+
+1.4-21
+------
+* Fixed a rare problem with a key init
+
 1.4-20
 ------
 * Added ContactLess support for Miura M010 and M007 (only for test purpose)
