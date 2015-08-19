@@ -1,6 +1,18 @@
 Changes
 =======
 
+1.4-26
+------
+* Added support for JVM with rxtx library
+* Updated paynet client library
+* Miura: Fixed fallback mode
+* Miura: Do not rely on “initialised” state and always do initialise encryption unless SRED ready = true.
+* Miura: Getting a directory for storing encryption keys from ConfigurationContinuation
+* Miura: Do not invoke Device.setPairingConfirmation
+* Miura: Added an error message if a key injection failed
+* Miura: Fixed a time field for a start tx command
+* Miura: Added an Application Selection on the PED
+
 1.4-22
 ------
 * Fixed a rare problem with MSR
