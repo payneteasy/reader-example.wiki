@@ -1,6 +1,10 @@
 Changes
 =======
 
+1.4-27
+------
+* Improved a Miura USB serial port detection on linux, windows and mac os
+
 1.4-26
 ------
 * Added support for JVM with rxtx library
