@@ -1,6 +1,17 @@
 Changes
 =======
 
+1.4-30
+------
+* For Miura M010 and M007 shows a contactless payment screen
+* Fixed getting the location manager for android 6.x
+* Removed deprecated readers
+* Added remote logging
+
+We've replaced org.slf4j:slf4j-android:1.6.1-RC1 with com.github.payneteasy.slf4j-remote:android:1.0-1
+
+Please see https://jitpack.io/#payneteasy/slf4j-remote to find out how to add the library to your project.
+
 1.4-27
 ------
 * Improved a Miura USB serial port detection on linux, windows and mac os
