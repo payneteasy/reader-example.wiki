@@ -1,6 +1,11 @@
 Changes
 =======
 
+1.4-41
+------
+
+Added Spire SPm2 support
+
 1.4-30
 ------
 * For Miura M010 and M007 shows a contactless payment screen
