@@ -1,6 +1,15 @@
 Changes
 =======
 
+1.4.43
+------
+
+* Added Inpas (Verifone) support
+
+To add support for Inpas terminals please add the following artefact to your project:
+
+com.payneteasy.android.reader.readers:readers-inpas
+
 1.4-41
 ------
 
