@@ -1,6 +1,18 @@
 Changes
 =======
 
+1.4.54
+------
+
+* added Pax and Verifone USB support
+
+New reader types: INPAS_VERIFONE_USB, INPAS_PAX_USB
+
+1.4.44
+------
+
+* Added Inpas (Pax) support
+
 1.4.43
 ------
 
