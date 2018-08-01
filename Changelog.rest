@@ -1,6 +1,38 @@
 Changes
 =======
 
+1.4-64 02/08/18
+------------------
+
+* [inpas-net] #53434 Fixed if address is null for InpasNetworkConnect
+* [inpas-usb] #53433 Fixed Thread.isInterrupted() on a null object reference
+* [spire] Removed bluetooth insecure connection
+
+1.4-62 11/07/18
+------------------
+
+* [common] Added logging stack trace when calling ICardReaderManager
+* [common] Changed slf4j-remote to 1.0-17
+* [inpas] Added logging all IProcessingEventListener calls
+* [inpas] Send logs at the end of the session
+* [inpas] Fetch configuration from the server before connecting to usb
+* [inpas] Create an error event if address is null
+
+1.4-60 09/06/18
+------------------
+
+* [inpas] Create an error event if address is null
+
+1.4-59 09/06/18
+------------------
+
+* [inpas] Added parameter to throw exception if cannot connect to POS terminal
+
+1.4-58 22/05/18
+------------------
+
+* [inpas] Fixed amount check
+
 1.4.54
 ------
 
