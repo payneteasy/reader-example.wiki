@@ -1,6 +1,21 @@
 Changes
 =======
 
+1.4.67 15/10/18
+------------------
+
+* [inpas] #55152 Added shouldThrowExceptionIfNotConnected
+
+1.4-66 01/10/18
+------------------
+
+* [inpas] Fixed IllegalStateException: No field 19. Using sa 1.0-8-2
+
+1.4-65 02/08/18
+------------------
+
+* [spire] #53459 Do not show "Cancel transaction" if a payment is APPROVED
+
 1.4-64 02/08/18
 ------------------
 
