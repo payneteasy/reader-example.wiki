@@ -1,6 +1,11 @@
 Changes
 =======
 
+1.4-68 15/10/18
+------------------
+
+* [inpas] #55166 Fixed NPE if network error while configuring
+
 1.4-67 15/10/18
 ------------------
 
