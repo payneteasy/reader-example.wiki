@@ -1,5 +1,10 @@
 Changes
 =======
+1.4-68 2018.12.05
+-----------------
+
+* Added ConfigurationContinuation.Builder.merchantName() to display a text on Spire SPm2
+* Made AndroidSignedHttpServiceImpl constructor public
 
 1.4-68 15/10/18
 ------------------
