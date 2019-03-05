@@ -10,6 +10,7 @@ Created new ICardReaderManager methods:
 * stopSession()
 
 These methods replace old ones:
+
 * onActivityCreate() and onActivityResume() replaced by startSaleSession()
 * onActivityDestroy() and onActivityPause() replaced by stopSession()
 
