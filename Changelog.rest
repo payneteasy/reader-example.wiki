@@ -1,6 +1,8 @@
 Changes
 =======
+
 1.4-76 2019.03.05
+-----------------
 
 Created new ICardReaderManager methods:
 
