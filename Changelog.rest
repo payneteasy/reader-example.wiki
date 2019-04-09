@@ -1,6 +1,14 @@
 Changes
 =======
 
+1.4-78 2019.04.09
+
+Чтобы их подключить нужно следующиее:
+1. Установить новую версию "Kassatka Payment Service APK" 1.0-8 https://mpos.pne.io/telpo/apk/kassatka-payment-service-1.0-8-signed.apk
+2. Обновить версию SDK до 1.4-77
+3. Для запуска reversal использовть ICardReaderManager.startReversalSession(), в который нужно передать ReversalSessionParameters( paynetOrderId, comment)
+4. Пример можно посмотреть тут https://github.com/payneteasy/reader-example-gradle/blob/71ceec53c338f8441becde2b9643bf1d7e8cd759/app/src/main/java/com/payneteasy/example/ReaderActivity.java#L68
+
 1.4-76 2019.03.05
 -----------------
 
