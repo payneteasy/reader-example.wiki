@@ -1,6 +1,10 @@
 Changes
 =======
 
+1.4-79 2019.04.09
+
+* Добавлены параметры для возвратов
+
 1.4-78 2019.04.09
 
 * Для запуска reversal использовть ICardReaderManager.startReversalSession(), в который нужно передать ReversalSessionParameters( paynetOrderId, comment)
