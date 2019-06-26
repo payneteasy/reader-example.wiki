@@ -1,6 +1,10 @@
 Changes
 =======
 
+1.4-80 2019.06.26
+
+* #77711 Disable DeferredCardReader manager for spire spm2
+
 1.4-79 2019.04.09
 
 * Добавлены параметры для возвратов
