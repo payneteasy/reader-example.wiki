@@ -1,6 +1,10 @@
 Changes
 =======
 
+1.4-81 2019.09.19
+
+* #79494 Enable getting Build.SERIAL if Build.MODEL == Kaccatka mini
+
 1.4-80 2019.06.26
 
 * #77711 Disable DeferredCardReader manager for spire spm2
