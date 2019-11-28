@@ -1,6 +1,10 @@
 Changes
 =======
 
+1.4-82 2019.11.28
+
+* #81540 Changed paynet libraries to the 3.35.17-51 version to get access to StatusResponse.readerEntryMode property
+
 1.4-81 2019.09.19
 
 * #79494 Enable getting Build.SERIAL if Build.MODEL == Kaccatka mini
