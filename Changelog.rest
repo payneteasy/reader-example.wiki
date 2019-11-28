@@ -3,7 +3,21 @@ Changes
 
 1.4-82 2019.11.28
 
-* #81540 Changed paynet libraries to the 3.35.17-51 version to get access to StatusResponse.readerEntryMode property
+* #81540 Changed paynet libraries to the 3.35.17-51 version to get access to StatusResponse.readerEntryType property
+
+```java
+public enum ReaderEntryType {
+    MAGNETIC_STRIPE_SIGNATURE,
+    EMV_CONTACT_PIN_OFFLINE,
+    EMV_CONTACT_PIN_OFFLINE_AND_SIGNATURE,
+    EMV_CONTACT_PIN_ONLINE,
+    EMV_CONTACT_SIGNATURE,
+    EMV_CONTACTLESS_SIGNATURE,
+    EMV_CONTACTLESS_SIGNATURE_MAGSTRIPE,
+    EMV_CONTACTLESS_PIN_ONLINE,
+    MOTO;
+}
+```
 
 1.4-81 2019.09.19
 
