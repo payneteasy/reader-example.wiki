@@ -19,6 +19,24 @@ public enum ReaderEntryType {
 }
 ```
 
+You cat print out to a receipt "**Entered PIN code**" if **StatusResponse.readerEntryType** is equal to: 
+
+* EMV_CONTACT_PIN_OFFLINE
+* EMV_CONTACT_PIN_OFFLINE_AND_SIGNATURE
+* EMV_CONTACT_PIN_ONLINE
+* EMV_CONTACTLESS_PIN_ONLINE
+
+Or more precisely:
+
+* **Entered PIN online code** for 
+
+ * EMV_CONTACT_PIN_OFFLINE
+ * EMV_CONTACT_PIN_OFFLINE_AND_SIGNATURE
+
+* **Entered PIN offline code**:
+ * EMV_CONTACT_PIN_ONLINE
+ * EMV_CONTACTLESS_PIN_ONLINE
+
 1.4-81 2019.09.19
 
 * #79494 Enable getting Build.SERIAL if Build.MODEL == Kaccatka mini
