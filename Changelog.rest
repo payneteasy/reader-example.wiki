@@ -38,6 +38,8 @@ Or more precisely:
  * EMV_CONTACT_PIN_ONLINE
  * EMV_CONTACTLESS_PIN_ONLINE
 
+.. figure:: https://github.com/payneteasy/reader-example/raw/master/receipt.svg
+
 1.4-81 2019.09.19
 -----------------
 
