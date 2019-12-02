@@ -29,12 +29,12 @@ You cat print out to a receipt "**Entered PIN code**" if **StatusResponse.reader
 
 Or more precisely:
 
-* **Entered PIN online code** for 
+* **Entered PIN offline code** for 
 
  * EMV_CONTACT_PIN_OFFLINE
  * EMV_CONTACT_PIN_OFFLINE_AND_SIGNATURE
 
-* **Entered PIN offline code**:
+* **Entered PIN online code**:
  * EMV_CONTACT_PIN_ONLINE
  * EMV_CONTACTLESS_PIN_ONLINE
 
