@@ -2,6 +2,7 @@ Changes
 =======
 
 1.4-82 2019.11.28
+-----------------
 
 * #81540 Changed paynet libraries to the 3.35.17-51 version to get access to StatusResponse.readerEntryType property
 
@@ -38,18 +39,22 @@ Or more precisely:
  * EMV_CONTACTLESS_PIN_ONLINE
 
 1.4-81 2019.09.19
+-----------------
 
 * #79494 Enable getting Build.SERIAL if Build.MODEL == Kaccatka mini
 
 1.4-80 2019.06.26
+-----------------
 
 * #77711 Disable DeferredCardReader manager for spire spm2
 
 1.4-79 2019.04.09
+-----------------
 
 * Добавлены параметры для возвратов
 
 1.4-78 2019.04.09
+-----------------
 
 * Для запуска reversal использовть ICardReaderManager.startReversalSession(), в который нужно передать ReversalSessionParameters( paynetOrderId, comment)
 * Пример можно посмотреть тут https://github.com/payneteasy/reader-example-gradle/blob/71ceec53c338f8441becde2b9643bf1d7e8cd759/app/src/main/java/com/payneteasy/example/ReaderActivity.java#L68
