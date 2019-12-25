@@ -1,6 +1,11 @@
 Changes
 =======
 
+1.4-84 2019.12.25
+-----------------
+
+* #82235 [telpo] Do not send emv advice if stage is not sale_emv_validating
+
 1.4-83 2019.12.18
 -----------------
 
