@@ -1,6 +1,11 @@
 Changes
 =======
 
+1.4-90 2020.03.26
+-----------------
+
+#84260 Added reversal support for Inpas (Pax/Verifone)
+
 1.4-86 2020.01.03
 -----------------
 
